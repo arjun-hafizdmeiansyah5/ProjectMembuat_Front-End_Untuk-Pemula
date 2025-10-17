@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bookshelf App - Arjun Hafizd</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+
+  <body>
+    <!-- ===== HEADER ===== -->
+    <header class="app-header">
+      <h1>📚 Bookshelf App</h1>
+      <p>Kelola koleksi buku bacaanmu dengan mudah dan interaktif.</p>
+    </header>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main class="main-layout">
+      <!-- ========== ARTICLE: KONTEN UTAMA ========== -->
+      <article class="content">
+        <!-- Form Tambah Buku -->
+        <section class="card">
+          <h2>Tambah Buku Baru</h2>
+          <form id="bookForm" data-testid="bookForm" class="form-grid">
+            <div>
+              <label for="bookFormTitle">Judul</label>
+              <input id="bookFormTitle" type="text" required data-testid="bookFormTitleInput" />
+            </div>
+
+            <div>
+              <label for="bookFormAuthor">Penulis</label>
+              <input id="bookFormAuthor" type="text" required data-testid="bookFormAuthorInput" />
+            </div>
+
+            <div>
+              <label for="bookFormYear">Tahun</label>
+              <input id="bookFormYear" type="number" required data-testid="bookFormYearInput" />
+            </div>
+
+            <div class="checkbox">
+              <label for="bookFormIsComplete">Selesai dibaca</label>
+              <input id="bookFormIsComplete" type="checkbox" data-testid="bookFormIsCompleteCheckbox" />
+            </div>
+
+            <button id="bookFormSubmit" type="submit" data-testid="bookFormSubmitButton">
+              Masukkan Buku ke rak <span id="formTarget">Belum selesai dibaca</span>
+            </button>
+          </form>
+        </section>
+
+        <!-- Form Pencarian Buku -->
+        <section class="card">
+          <h2>Cari Buku</h2>
+          <form id="searchBook" data-testid="searchBookForm" class="search-form">
+            <input
+              id="searchBookTitle"
+              type="text"
+              placeholder="Cari berdasarkan judul..."
+              data-testid="searchBookFormTitleInput"
+            />
+            <button type="submit" data-testid="searchBookFormSubmitButton">Cari</button>
+            <button type="button" id="clearSearch" class="btn-light">Reset</button>
+          </form>
+        </section>
+
+        <!-- Daftar Buku -->
+        <section class="card books-section">
+          <div class="book-column">
+            <h2>Belum selesai dibaca</h2>
+            <div id="incompleteBookList" data-testid="incompleteBookList" class="book-list"></div>
+          </div>
+
+          <div class="book-column">
+            <h2>Selesai dibaca</h2>
+            <div id="completeBookList" data-testid="completeBookList" class="book-list"></div>
+          </div>
+        </section>
+      </article>
+
+      <!-- ========== ASIDE: PROFIL PENULIS ========== -->
+      <aside class="sidebar card">
+        <h2>Tentang Penulis</h2>
+        <figure class="profile">
+          <img src="/gambar/Gambar1_.jpeg" alt="Foto Arjun Hafizd" />
+          <figcaption>
+            <h3>Arjun Hafizd</h3>
+            <p>Front-End Enthusiast</p>
+            <p class="small">Belajar membuat aplikasi interaktif dengan JavaScript dan CSS modern.</p>
+          </figcaption>
+        </figure>
+        <hr />
+        <p class="quote">"Buku adalah jendela dunia — dan setiap baris kode adalah jalannya."</p>
+      </aside>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="app-footer">
+      <p>© 2025 Arjun Hafizd • Dibuat untuk Submission Dicoding</p>
+    </footer>
+  </body>
+</html>
